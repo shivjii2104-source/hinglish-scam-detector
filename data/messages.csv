@@ -1,0 +1,101 @@
+text,label,scam_type,source,template_id
+"Aapka KYC expire ho gaya hai, abhi link pe click karke update karo",scam,kyc,ai,1001
+"Sir aapka bank account aaj band ho jayega, PAN verify karne ke liye OTP bhejo",scam,kyc,ai,1002
+"KYC pending hai, warna wallet block hoga. Is app ko download karo",scam,kyc,ai,1003
+"Badhai ho! Aapne 25 lakh ki lottery jeeti hai, processing fee bhejo",scam,lottery,ai,1004
+"Lucky draw mein aapka number select hua hai, inaam ke liye abhi call karein",scam,lottery,ai,1005
+"Free phone jeetne ka mauka, bas 99 rupaye registration bharo",scam,lottery,ai,1006
+"Ghar baithe roz 3000 kamao, sirf video like karna hai. Abhi join karo",scam,job,ai,1007
+"Aapki job pakki ho gayi hai, joining ke liye 1500 security deposit bhejo",scam,job,ai,1008
+"Part time kaam chahiye? Telegram pe task karo aur paise pao, pehle recharge karna hoga",scam,job,ai,1009
+"Aaj raat 9 baje bijli kat jayegi, pichla bill update nahi hua. Is number pe call karo",scam,electricity,ai,1010
+"Bijli connection band hone wala hai, turant link se payment karein",scam,electricity,ai,1011
+"Meter verification baki hai, officer ko 10 rupaye bhejne ke liye ye app daalo",scam,electricity,ai,1012
+"Aapko 2000 ka cashback mila hai, paane ke liye UPI PIN daalo",scam,upi,ai,1013
+"Galti se aapko 5000 bhej diye, please ye collect request accept karke wapas karo",scam,upi,ai,1014
+"Refund ke liye QR code scan karo aur PIN enter karo",scam,upi,ai,1015
+"Kal 10 baje class hai, late mat hona",genuine,none,ai,1016
+"Mummy ne kaha hai aate waqt doodh le aana",genuine,none,ai,1017
+"Bhai notes bhej de, kal exam hai",genuine,none,ai,1018
+"Aapka OTP 4 minute tak valid hai. Kisi ke saath share na karein",genuine,none,ai,1019
+"Aapke khate se 500 rupaye debit hue hain. Ye aapne nahi kiya to bank branch se sampark karein",genuine,none,ai,1020
+"Aapka bijli bill ban gaya hai, official app par dekh sakte hain",genuine,none,ai,1021
+"KYC ke liye apne documents lekar branch aa jaiye, koi fee nahi hai",genuine,none,ai,1022
+"Job interview Friday ko hai, resume ki do copy saath laana",genuine,none,ai,1023
+"Maine UPI se paise bhej diye, check kar lena",genuine,none,ai,1024
+"Aapka parcel aaj shaam tak deliver ho jayega",genuine,none,ai,1025
+"Library ki book is hafte return karni hai",genuine,none,ai,1026
+"Recharge khatam hone wala hai, apne hisaab se plan dekh lein",genuine,none,ai,1027
+"Lottery wale message pe bharosa mat karna, wo fraud hota hai",genuine,none,ai,1028
+"Dinner ke liye kya banau, jaldi batao",genuine,none,ai,1029
+"Project meeting shaam 5 baje library mein hai",genuine,none,ai,1030
+"Aapka ATM card block ho gaya hai, chalu karne ke liye card details bhejein",scam,kyc,sample,2001
+"SIM verification nahi hua to number aaj band hoga, turant call karo",scam,kyc,sample,2002
+"Aapne car jeeti hai, delivery charge jama karke claim karein",scam,lottery,sample,2003
+"Festival offer mein aapka naam nikla hai, gift ke liye link kholo",scam,lottery,sample,2004
+"Bina interview naukri, sirf form fees bhar ke seat book karo",scam,job,sample,2005
+"Data entry se mahine ke 40000 kamao, pehle security amount do",scam,job,sample,2006
+"Light ka bill pending hai, aaj payment nahi ki to supply band",scam,electricity,sample,2007
+"Bijli subsidy paane ke liye is link par bank detail bharo",scam,electricity,sample,2008
+"Paise receive karne ke liye apna UPI PIN enter karein",scam,upi,sample,2009
+"Aapka reward expire hone wala hai, request approve karke paise lo",scam,upi,sample,2010
+"Aaj lab cancel hai, sir kal lenge",genuine,none,sample,2011
+"Ghar pahunch ke ek message kar dena",genuine,none,sample,2012
+"Sunday ko cricket khelne chalega kya",genuine,none,sample,2013
+"Assignment Monday tak submit karna hai",genuine,none,sample,2014
+"Papa ne pucha hai train kitne baje ki hai",genuine,none,sample,2015
+"Mess mein aaj khana late milega",genuine,none,sample,2016
+"Maine tumhara charger apne bag mein rakh liya hai",genuine,none,sample,2017
+"Aapka order pack ho gaya hai, app mein status dekh sakte hain",genuine,none,sample,2018
+"Bank kal chhutti ke karan band rahega",genuine,none,sample,2019
+"Happy birthday, party kab de raha hai",genuine,none,sample,2020
+"Aapka PAN link nahi hai, account freeze hoga, abhi details bhejo",scam,kyc,sample,3001
+"Net banking band ho gayi hai, password batakar chalu karwayein",scam,kyc,sample,3002
+"Wallet verify karne ke liye screen share app install karo",scam,kyc,sample,3003
+"Credit card limit badhane ke liye CVV aur OTP bataiye",scam,kyc,sample,3004
+"Aadhaar update fail hua hai, is link pe dobara bharo",scam,kyc,sample,3005
+"KBC se 15 lakh jeete hain, is number pe WhatsApp karo",scam,lottery,sample,3006
+"Aapka coupon lucky nikla, tax bharke inaam le jao",scam,lottery,sample,3007
+"Spin karo aur iPhone jeeto, sirf shipping fee deni hai",scam,lottery,sample,3008
+"Company ki anniversary par muft gift, 10 logon ko forward karo",scam,lottery,sample,3009
+"Scooty inaam mein mili hai, file charge aaj hi bhejein",scam,lottery,sample,3010
+"Hotel rating do aur har din 5000 kamao, deposit se start karo",scam,job,sample,3011
+"Airport job confirm hai, uniform ke paise pehle jama karein",scam,job,sample,3012
+"Typing job ghar se, registration ke 500 bhejo",scam,job,sample,3013
+"Crypto group join karo, paisa ek hafte mein double",scam,job,sample,3014
+"Selection ho gaya, offer letter ke liye fees pay karo",scam,job,sample,3015
+"Meter aaj raat cut hoga, officer ke personal number pe call karein",scam,electricity,sample,3016
+"Bill update karne ke liye ye apk file download karo",scam,electricity,sample,3017
+"Purana bill bacha hai, 10 minute mein pay karo warna line kategi",scam,electricity,sample,3018
+"Bijli refund aaya hai, card number bhejkar le lo",scam,electricity,sample,3019
+"Naya meter lagwane ke liye is UPI par advance bhejo",scam,electricity,sample,3020
+"Cashback scratch karo aur PIN daal kar paise pao",scam,upi,sample,3021
+"Army officer hoon, saman kharidna hai, pehle ye QR scan karo",scam,upi,sample,3022
+"Galat number pe paise chale gaye, turant wapas bhejo warna police case",scam,upi,sample,3023
+"Loan approve ho gaya, processing ke 999 abhi transfer karein",scam,upi,sample,3024
+"Parcel atka hai, chhota sa charge is link se bharo",scam,upi,sample,3025
+"Kal subah 8 baje gate pe milte hain",genuine,none,sample,3026
+"Tumne physics ka assignment kar liya kya",genuine,none,sample,3027
+"Aaj ghar late aaunga, khana rakh dena",genuine,none,sample,3028
+"Attendance short hai to sir se baat kar lo",genuine,none,sample,3029
+"Library card mere paas reh gaya, kal de dunga",genuine,none,sample,3030
+"Bus nikal gayi, auto se aa raha hoon",genuine,none,sample,3031
+"Dadi ki dawai lana mat bhoolna",genuine,none,sample,3032
+"Aaj shaam ko market chalna hai",genuine,none,sample,3033
+"Result portal pe aa gaya hai, check kar lo",genuine,none,sample,3034
+"Fees jama karne ki last date college notice board pe hai",genuine,none,sample,3035
+"Aapka OTP kisi ko na batayein, bank kabhi nahi maangta",genuine,none,sample,3036
+"Aapka bill payment safal raha, dhanyavaad",genuine,none,sample,3037
+"Aapke account mein salary credit ho gayi hai",genuine,none,sample,3038
+"Gas cylinder kal deliver hoga, ghar par rahiye",genuine,none,sample,3039
+"Doctor ka appointment parson 11 baje hai",genuine,none,sample,3040
+"Group photo bhej do yaar",genuine,none,sample,3041
+"Wifi ka password badal diya hai, ghar aake le lena",genuine,none,sample,3042
+"Movie ki ticket book kar di, 6 baje pahunchna",genuine,none,sample,3043
+"Hostel mein paani do ghante band rahega",genuine,none,sample,3044
+"Interview ke liye koi fees nahi lagti, seedha office aaiye",genuine,none,sample,3045
+"Aapne jo paise udhar diye the, maine lauta diye",genuine,none,sample,3046
+"Coding contest ka link group mein daala hai",genuine,none,sample,3047
+"Mobile recharge ho gaya, thank you bhai",genuine,none,sample,3048
+"Kal holiday hai, class nahi lagegi",genuine,none,sample,3049
+"Train 20 minute late chal rahi hai",genuine,none,sample,3050
